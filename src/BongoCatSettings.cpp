@@ -59,8 +59,8 @@ TextInput* BongoCatSettings::createTextInput(char const* placeholder, std::funct
     input->setMaxCharCount(5);
     input->getBGSprite()->setScale(0.35);
     input->setCallback(callback);
-    input->getInputNode()->setAnchorPoint(ccp(0, 0));
-    input->getInputNode()->setScale(0.83);
+    input->getParent()->setAnchorPoint(ccp(0, 0));
+    input->getParent()->setScale(0.83);
     return input;
 }
 
